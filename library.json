@@ -13,8 +13,18 @@
       "updatedAt": "2027-01-01T15:59:02.874Z"
     }
   ],
-  "playlists": [],
+  "playlists": [
+    {
+      "id": "uptempo-tracks",
+      "title": "uptempo tracks",
+      "trackIds": [],
+      "layout": "list",
+      "visible": true
+    }
+  ],
   "display": {
-    "playlistOrder": []
+    "playlistOrder": [
+      "uptempo-tracks"
+    ]
   }
 }
