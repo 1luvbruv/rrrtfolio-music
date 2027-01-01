@@ -1,7 +1,20 @@
 {
   "version": 1,
   "defaultArtwork": null,
-  "tracks": [],
+  "tracks": [
+    {
+      "id": "rank1-such-is-life-stingin-rogerrrs-3-rework",
+      "title": "rank1 - such is life (stingin rogeRrr's 3 rework)",
+      "file": "tracks/rank1-such-is-life-stingin-rogerrrs-3-rework-v1.mp3",
+      "version": 1,
+      "downloadable": true,
+      "durationSec": 483,
+      "addedAt": "2027-01-01T15:59:02.874Z",
+      "updatedAt": "2027-01-01T15:59:02.874Z"
+    }
+  ],
   "playlists": [],
-  "display": { "playlistOrder": [] }
+  "display": {
+    "playlistOrder": []
+  }
 }
