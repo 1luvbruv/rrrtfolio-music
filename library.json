@@ -17,7 +17,9 @@
     {
       "id": "uptempo-tracks",
       "title": "uptempo tracks",
-      "trackIds": [],
+      "trackIds": [
+        "rank1-such-is-life-stingin-rogerrrs-3-rework"
+      ],
       "layout": "list",
       "visible": true
     }
